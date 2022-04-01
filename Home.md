@@ -1,5 +1,5 @@
-# Welcome to the HSL-Account-Form wiki!# 
-## The following is a representation of the HSL Affiliate Account Form and Logic behind it. 
+# Welcome to the HSL-Account-Form wiki! 
+## This page outlines in detail the HSL Affiliate Account Form and Logic behind it. 
 
 ### General Notes:
 -    In many cases, the system copies values from one field to the other, and/or creates new values for the patrons account automatically.
@@ -9,10 +9,11 @@
 ### Process Overview
 1. Account requested- patron fills out form. 
 1. Gets Thank you page.
-1. Based on logic in screenshot below, form fields are populated based on user input of form.
+1. Based on conditional logic (see screenshot below), form fields are populated based on user input of form.
     * user last name is copied to the password field 
     * If user is requesting new- a number is generated automatically using the 988 prefix and more for a total of 8 digits, which is then copied to the “affiliate number” field
     * If renewal, the users previous account number is copied to the “affiliate number”
+![](https://libapps.libraries.uc.edu/main/images/conditionallogic.png)
 1. 1st Approver gets either the “Renewal” or “New” account request with fields as above values 
 1. 1st Approver either denies or approves
     * If approves, clicks approval in email, which opens up JotForm and indicates whether approval is successful. 
